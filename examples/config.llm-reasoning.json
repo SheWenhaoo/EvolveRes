@@ -1,0 +1,63 @@
+{
+  "project": {
+    "name": "llm-reasoning-radar",
+    "field": "Large language model reasoning. Focus on test-time scaling, verifier-guided search, process supervision, chain-of-thought distillation, self-correction, tool-augmented reasoning, long-context reasoning, and evaluation methods for mathematical, scientific, coding, and agentic reasoning.",
+    "language": "zh-CN",
+    "link_style": "wikilink"
+  },
+  "cadence": {
+    "daily": true,
+    "weekly": true,
+    "monthly": true,
+    "quarterly": true
+  },
+  "search": {
+    "first_run_years": 10,
+    "routine_recent_days": 3,
+    "weekly_recent_days": 30,
+    "monthly_recent_days": 120,
+    "seed_topics": [
+      "large language model reasoning",
+      "test time scaling language models",
+      "verifier guided search LLM",
+      "process supervision language models",
+      "chain of thought distillation",
+      "self correction large language models",
+      "tool augmented reasoning"
+    ],
+    "bridge_terms": [
+      "mathematical reasoning",
+      "scientific reasoning",
+      "code reasoning",
+      "agentic reasoning",
+      "long context reasoning",
+      "reward model",
+      "search and planning"
+    ]
+  },
+  "scoring": {
+    "scale": "0-5",
+    "fields": [
+      "domain_relevance",
+      "method_relevance",
+      "frontier_value",
+      "lineage_value",
+      "read_priority"
+    ]
+  },
+  "threads": [
+    "problem-mechanism-lineage",
+    "representation-and-state",
+    "planning-decision-control",
+    "memory-context-and-adaptation",
+    "data-benchmarks-and-evaluation",
+    "foundation-to-specialization"
+  ],
+  "agent": {
+    "first_run_instruction": "Parse the field into concrete technical threads only after reading initial literature evidence.",
+    "daily_instruction": "Prioritize incremental frontier tracking and research judgment.",
+    "weekly_instruction": "Run broader recalibration and correct drift.",
+    "monthly_instruction": "Summarize field structure and re-rank core papers.",
+    "quarterly_instruction": "Generate strategic research directions."
+  }
+}

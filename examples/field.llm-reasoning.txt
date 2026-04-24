@@ -1,0 +1,1 @@
+Large language model reasoning. Focus on test-time scaling, verifier-guided search, process supervision, chain-of-thought distillation, self-correction, tool-augmented reasoning, long-context reasoning, and evaluation methods for mathematical, scientific, coding, and agentic reasoning.
